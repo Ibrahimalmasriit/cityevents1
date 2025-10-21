@@ -233,6 +233,43 @@ try {
         <?php endif; ?>
       </div>
     </section>
+
+      <!-- الطلاب المشلركين -->
+      <section class="team-section">
+            <div class="container">
+                <h2 class="section-title"><?php echo $lang['team_section_title']; ?></h2>
+                <div class="row">
+                    <div class="col-md-3 mb-4">
+                        <div class="team-member">
+                            <img src="img/stu1.png" alt="عضو الفريق" class="team-img">
+                            <h4><?php echo $lang['team_member_1_name']; ?></h4>
+                            <h4>alma_232709</h4>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="team-member">
+                            <img src="img/stu2.png" alt="عضو الفريق" class="team-img">
+                            <h4><?php echo $lang['team_member_2_name']; ?></h4>
+                            <h4>amgiyan_254576</h4>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="team-member">
+                            <img src="img/stu3.png" alt="عضو الفريق" class="team-img">
+                            <h4><?php echo $lang['team_member_3_name']; ?></h4>
+                            <h4>ibrahim_207485</h4>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="team-member">
+                            <img src="img/stu4.png" alt="عضو الفريق" class="team-img">
+                            <h4><?php echo $lang['team_member_4_name']; ?></h4>
+                            <h4>ibrahim_197132</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
   </main>
 
   <!-- ازار السكرول والدارك مود والفوتر -->
@@ -280,4 +317,5 @@ try {
     </div>
   </footer>
 </body>
+
 </html>
